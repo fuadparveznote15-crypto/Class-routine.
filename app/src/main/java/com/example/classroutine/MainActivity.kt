@@ -13,5 +13,9 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnRegister).setOnClickListener {
             startActivity(Intent(this, RegisterActivity::class.java))
         }
+
+        findViewById<Button>(R.id.btnLogin).setOnClickListener {
+            startActivity(Intent(this, LoginActivity::class.java))
+        }
     }
 }
